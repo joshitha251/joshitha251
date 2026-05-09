@@ -2,13 +2,12 @@
 
 💻 Diploma CSE Student  
 🚀 Full Stack Developer  
-🐍 Django Developer  
 🌱 Building real-world projects  
 
-## 🚀 Projects
+##  Projects:
 
 ### 📘 Student Management System
-A full-stack Django web application with:
+Deployed a full-stack Django web application with:
 - Authentication
 - CRUD Operations
 - Search Functionality
@@ -19,8 +18,7 @@ A full-stack Django web application with:
 Personal portfolio website showcasing projects and skills.
 
 
-## 🛠 Tech Stack
-
+## Tech Stack
 - Python
 - Django
 - HTML
@@ -31,12 +29,10 @@ Personal portfolio website showcasing projects and skills.
 - java
 
 
-## 📈 Currently Learning
-
+## Currently Learning
 - node.js
 - react
 - Deployment
 
 ## 📫 Connect With Me
-
 - GitHub: https://github.com/joshitha251
